@@ -48,39 +48,42 @@ Didier Carrillo | Technical Lead | didiercarrillo40@ku.edu
 <li>[ ] Set up the initial Qt/C++ project skeleton</li>
 </ul>
 <hr>
-### Meeting 2 — Friday, September 11, 2026
-**Attendees:** Full team
- 
-**Items completed (with hours):**
- 
-- Created the shared Slack workspace/channel and added all members — *Will (1–1.5 hr)*
-- Created the GitHub repository and added all members as collaborators — *Aidan (0.5 hr)*
-- Collected everyone's contact info — *Full team (0.5 hr)*
-**Decisions made:**
- 
-- **Effort estimation:** Agreed on how we determine person-hour estimates — documented in full on the [Person-Hours Estimation](Person-Hours-Estimation) page (Use Case Points method, cross-checked with a bottom-up task estimate).
-- **Roles:**
-  - Frontend Developer: Jaydee
-  - Backend Developers: Ethan, Zackary
-  - Project Manager: Will
-  - Quality Testing: Lea
-  - Technical Lead: Didier
-  - Version Control & Code Quality: Aidan
-- **Workflow / data-flow pipeline:**
-  - **Input Handler:** event list → array of `(coordinate, action)`
-  - **Backend:** takes the array, stores the data
-  - **Logic Handler:** takes the data, computes the outcome of the input → object (`flag`, `number`, `mine` = loss, or `full map revealed` = win)
-  - **Frontend:** takes the objects and displays the result to the user
-- **Workload split:**
-  - Quality Testing → User Interface and Input
-  - Backend Developers → Logic Handler and Board Manager
-  - Quality Testing → tests code as it is created
-  - Technical Lead → ensures all parts work together and leads demos
-**Action items:**
- 
-- [ ] Create the frontend interface
-- [ ] Enable intake of user input
-- [ ] Implement functional game logic
-- [ ] Implement board information storage
-
-</body>
+<h3>Meeting 2 — Friday, September 11, 2026</h3>
+<p><strong>Attendees:</strong> Full team</p>
+<p><strong>Decisions made:</strong></p>
+<ul>
+<li><strong>Effort estimation:</strong> Agreed on how we determine person-hour estimates — documented in full on the <a href="Person-Hours-Estimation">Person-Hours Estimation</a> page (Use Case Points method, cross-checked with a bottom-up task estimate).</li>
+<li><strong>Roles:</strong>
+  <ul>
+  <li>Frontend Developer: Jaydee</li>
+  <li>Backend Developers: Ethan, Zackary</li>
+  <li>Project Manager: Will</li>
+  <li>Quality Testing: Lea</li>
+  <li>Technical Lead: Didier</li>
+  <li>Version Control &amp; Code Quality: Aidan</li>
+  </ul>
+</li>
+<li><strong>Workflow / data-flow pipeline:</strong>
+  <ul>
+  <li><strong>Input Handler:</strong> event list → array of <code>(coordinate, action)</code></li>
+  <li><strong>Backend:</strong> takes the array, stores the data</li>
+  <li><strong>Logic Handler:</strong> takes the data, computes the outcome of the input → object (<code>flag</code>, <code>number</code>, <code>mine</code> = loss, or <code>full map revealed</code> = win)</li>
+  <li><strong>Frontend:</strong> takes the objects and displays the result to the user</li>
+  </ul>
+</li>
+<li><strong>Workload split:</strong>
+  <ul>
+  <li>Quality Testing → User Interface and Input</li>
+  <li>Backend Developers → Logic Handler and Board Manager</li>
+  <li>Quality Testing → tests code as it is created</li>
+  <li>Technical Lead → ensures all parts work together and leads demos</li>
+  </ul>
+</li>
+</ul>
+<p><strong>Action items:</strong></p>
+<ul>
+<li>[ ] Create the frontend interface</li>
+<li>[ ] Enable intake of user input</li>
+<li>[ ] Implement functional game logic</li>
+<li>[ ] Implement board information storage</li>
+</ul>
