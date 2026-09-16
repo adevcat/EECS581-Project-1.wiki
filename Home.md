@@ -52,7 +52,7 @@ Didier Carrillo | Technical Lead | didiercarrillo40@ku.edu
 <p><strong>Attendees:</strong> Full team</p>
 <p><strong>Decisions made:</strong></p>
 <ul>
-<li><strong>Effort estimation:</strong> Agreed on how we determine person-hour estimates — documented in full on the <a href="Person-Hours-Estimation">Person-Hours Estimation</a> page (Use Case Points method, cross-checked with a bottom-up task estimate).</li>
+<li><strong>Effort estimation:</strong> Agreed on how we determine person-hour estimates — documented in full on the <a href="Hour-Estimation">Person-Hours Estimation</a> page (Use Case Points method, cross-checked with a bottom-up task estimate).</li>
 <li><strong>Roles:</strong>
   <ul>
   <li>Frontend Developer: Jaydee</li>
