@@ -12,13 +12,13 @@
 
 Name | Role | Contact email
 -- | -- | --
-Will Godderz | TBD | wgodderz@yahoo.com
-Jaydee Brown | TBD | jaydee.brown0504@gmail.com
-Lea Syed | TBD | l680s429@ku.edu
-Aidan Bergeman | TBD | aidanbergeman@gmail.com
-Zackary Rhodes | TBD | zackary.rhodes@icloud.com
-Ethan Gao | TBD | e784g298@home.ku.edu
-Didier Carrillo | TBD | didiercarrillo40@ku.edu
+Will Godderz | Project Manager | wgodderz@yahoo.com
+Jaydee Brown | Frontend Developer | jaydee.brown0504@gmail.com
+Lea Syed | Quality Testing (UI & Input) | l680s429@ku.edu
+Aidan Bergeman | Version Control & Code Quality | aidanbergeman@gmail.com
+Zackary Rhodes | Backend Developer | zackary.rhodes@icloud.com
+Ethan Gao | Backend Developer | e784g298@home.ku.edu
+Didier Carrillo | Technical Lead | didiercarrillo40@ku.edu
 
 
 <hr>
@@ -48,4 +48,39 @@ Didier Carrillo | TBD | didiercarrillo40@ku.edu
 <li>[ ] Set up the initial Qt/C++ project skeleton</li>
 </ul>
 <hr>
+### Meeting 2 — Friday, September 11, 2026
+**Attendees:** Full team
+ 
+**Items completed (with hours):**
+ 
+- Created the shared Slack workspace/channel and added all members — *Will (1–1.5 hr)*
+- Created the GitHub repository and added all members as collaborators — *Aidan (0.5 hr)*
+- Collected everyone's contact info — *Full team (0.5 hr)*
+**Decisions made:**
+ 
+- **Effort estimation:** Agreed on how we determine person-hour estimates — documented in full on the [Person-Hours Estimation](Person-Hours-Estimation) page (Use Case Points method, cross-checked with a bottom-up task estimate).
+- **Roles:**
+  - Frontend Developer: Jaydee
+  - Backend Developers: Ethan, Zackary
+  - Project Manager: Will
+  - Quality Testing: Lea
+  - Technical Lead: Didier
+  - Version Control & Code Quality: Aidan
+- **Workflow / data-flow pipeline:**
+  - **Input Handler:** event list → array of `(coordinate, action)`
+  - **Backend:** takes the array, stores the data
+  - **Logic Handler:** takes the data, computes the outcome of the input → object (`flag`, `number`, `mine` = loss, or `full map revealed` = win)
+  - **Frontend:** takes the objects and displays the result to the user
+- **Workload split:**
+  - Quality Testing → User Interface and Input
+  - Backend Developers → Logic Handler and Board Manager
+  - Quality Testing → tests code as it is created
+  - Technical Lead → ensures all parts work together and leads demos
+**Action items:**
+ 
+- [ ] Create the frontend interface
+- [ ] Enable intake of user input
+- [ ] Implement functional game logic
+- [ ] Implement board information storage
+
 </body>
