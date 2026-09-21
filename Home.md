@@ -195,7 +195,7 @@ Didier Carrillo | Technical Lead | didiercarrillo40@ku.edu
   </tr>
   <tr>
     <td>9/9/2026</td>
-    <td></td>
+    <td>1 hour</td>
     <td></td>
     <td>1 hour</td>
     <td></td>
