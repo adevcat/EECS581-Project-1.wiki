@@ -110,7 +110,7 @@ Didier Carrillo | Technical Lead | didiercarrillo40@ku.edu
 <li>[ ] Improve and test build instructions</li>
 </ul>
 <hr>
-<h3>Time Tracking</h3>
+<h2>Time Tracking</h2>
 <table><thead>
   <tr>
     <th></th>
