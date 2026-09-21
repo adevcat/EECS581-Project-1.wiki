@@ -195,7 +195,7 @@ Didier Carrillo | Technical Lead | didiercarrillo40@ku.edu
   </tr>
   <tr>
     <td>9/9/2026</td>
-    <td>1 hour</td>
+    <td></td>
     <td></td>
     <td>1 hour</td>
     <td></td>
@@ -240,7 +240,7 @@ Didier Carrillo | Technical Lead | didiercarrillo40@ku.edu
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>1.5 hours</td>
     <td></td>
   </tr>
   <tr>
@@ -260,7 +260,7 @@ Didier Carrillo | Technical Lead | didiercarrillo40@ku.edu
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>0.5 hours</td>
     <td>3 hours</td>
   </tr>
   <tr>
