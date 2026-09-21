@@ -109,3 +109,208 @@ Didier Carrillo | Technical Lead | didiercarrillo40@ku.edu
 <ul>
 <li>[ ] Improve and test build instructions</li>
 </ul>
+<hr>
+<h3>Time Tracking</h3>
+<table><thead>
+  <tr>
+    <th></th>
+    <th>Will Godderz</th>
+    <th>Jaydee Brown</th>
+    <th>Lea Sulthana Syed</th>
+    <th>Aidan Bergeman</th>
+    <th>Zackary Rhodes</th>
+    <th>Ethan Gao</th>
+    <th>Didier Carrillo</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td>9/2/2026</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+  </tr>
+  <tr>
+    <td>9/3/2026</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/4/2026</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/5/2026</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/6/2026</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/7/2026</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/8/2026</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/9/2026</td>
+    <td></td>
+    <td></td>
+    <td>1 hour</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/10/2026</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/11/2026</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/12/2026</td>
+    <td></td>
+    <td>4 hours</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/13/2026</td>
+    <td></td>
+    <td>2 hours</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/14/2026</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>1 hour</td>
+    <td></td>
+    <td></td>
+    <td>1 hour</td>
+  </tr>
+  <tr>
+    <td>9/15/2026</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>3 hours</td>
+  </tr>
+  <tr>
+    <td>9/16/2026</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>3 hours</td>
+  </tr>
+  <tr>
+    <td>9/17/2026</td>
+    <td>4.5 hours</td>
+    <td>1 hour</td>
+    <td>3 hours</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/18/2026</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+    <td>1 hour</td>
+  </tr>
+  <tr>
+    <td>9/19/2026</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>3 hours</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>9/20/2026</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>3 hours</td>
+  </tr>
+</tbody></table>
