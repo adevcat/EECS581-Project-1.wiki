@@ -87,3 +87,25 @@ Didier Carrillo | Technical Lead | didiercarrillo40@ku.edu
 <li>[ ] Implement functional game logic</li>
 <li>[ ] Implement board information storage</li>
 </ul>
+<hr>
+<h3>Meeting 3 — Friday, September 18, 2026</h3>
+<p><strong>Attendees:</strong> Full team</p>
+<p><strong>Time:</strong> 9:00–10:00 AM</p>
+<p><strong>Place:</strong> Eaton 3002</p>
+<p><strong>Items completed:</strong></p>
+<ul>
+<li>Created the frontend interface (Jaydee)</li>
+<li>User input intake (Jaydee and Will)</li>
+<li>Board information storage (Zackary)</li>
+<li>Functional game logic created (Ethan and Will)</li>
+<li>Working demo and program comments (Lea and Will)</li>
+<li>Project and data-flow diagrams (Didier)</li>
+</ul>
+<p><strong>Decisions made:</strong></p>
+<ul>
+<li><strong>Add to diagrams:</strong> Better representation of how data flows.</li>
+</ul>
+<p><strong>Action items:</strong></p>
+<ul>
+<li>[ ] Improve and test build instructions</li>
+</ul>
